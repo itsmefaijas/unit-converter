@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Converter — land, gold, length, temperature and more</title>
+<meta name="description" content="Convert units offline: length, area and land (cent, ground, acre, dunam, feddan), weight and gold (tola, pavan, troy ounce), volume, speed, data, time, energy, temperature and fuel economy.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Unit Converter</h1><p>Everyday units, plus land and gold units used in Kerala and the Gulf</p></header>
+<main>
+<section class="card">
+  <div class="row cats" id="cats" role="group" aria-label="Category"></div>
+  <div class="conv">
+    <div><label class="field">Value<input id="val" inputmode="decimal" value="1"></label><label class="field">From<select id="from"></select></label></div>
+    <button id="swap" type="button" aria-label="Swap units">⇄</button>
+    <div><label class="field">To<select id="to"></select></label><div class="big" id="out" aria-live="polite"></div></div>
+  </div>
+  <p class="note" id="formula"></p>
+</section>
+<section class="card"><h2 id="allTitle">All units</h2><table><tbody id="all"></tbody></table></section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/unit-converter">Source on GitHub</a> · MIT</footer>
+<script src="units.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,1 @@
+{ "name": "unit-converter", "version": "1.0.0", "private": true, "description": "Offline unit converter with Kerala and Gulf land and gold units", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }
