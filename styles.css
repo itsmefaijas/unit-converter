@@ -97,3 +97,9 @@ footer a{color:var(--blue);font-weight:600}
 .conv{display:grid;grid-template-columns:1fr auto 1fr;gap:.6rem;align-items:end}@media(max-width:640px){.conv{grid-template-columns:1fr}}
 #val{font-size:1.3rem}.big{font-size:1.8rem;font-weight:800;word-break:break-all}
 table{width:100%;border-collapse:collapse}td{padding:.3rem .4rem;border-bottom:1px solid rgba(127,127,127,.2)}td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+
+/* v3 features */
+.big.small{font-size:1.35rem}
+.recent{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin-top:.6rem}
+.recent .chip{font-size:.85rem;padding:.25rem .6rem;min-height:0;border-radius:999px}
+#quick{font-size:1.15rem;width:100%}

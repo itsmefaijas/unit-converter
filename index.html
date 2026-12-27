@@ -16,6 +16,10 @@
 <header class="top"><h1>Unit Converter</h1><p>Everyday units, plus land and gold units used in Kerala and the Gulf</p></header>
 <main>
 <section class="card">
+  <label class="field">Type it<input id="quick" placeholder="5 cent to sqft · 22 pavan in g · 32 psi to bar" autocomplete="off"></label>
+  <p class="big small" id="quickOut" aria-live="polite"></p>
+</section>
+<section class="card">
   <div class="row cats" id="cats" role="group" aria-label="Category"></div>
   <div class="conv">
     <div><label class="field">Value<input id="val" inputmode="decimal" value="1"></label><label class="field">From<select id="from"></select></label></div>
@@ -23,8 +27,31 @@
     <div><label class="field">To<select id="to"></select></label><div class="big" id="out" aria-live="polite"></div></div>
   </div>
   <p class="note" id="formula"></p>
+  <div class="row">
+    <label class="field">Digits<select id="sig"><option value="4">4</option><option value="6">6</option><option value="8" selected>8</option><option value="12">12</option></select></label>
+    <button class="primary" id="copyRes" type="button">Copy result</button><button id="share" type="button">Copy link</button>
+  </div>
+  <div class="recent" id="recent"></div>
 </section>
 <section class="card"><h2 id="allTitle">All units</h2><table><tbody id="all"></tbody></table></section>
+<section class="card">
+  <h2>Plot area from length and width</h2>
+  <div class="row"><label class="field">Length<input id="pl" inputmode="decimal" value="40"></label><label class="field">Width<input id="pw" inputmode="decimal" value="60"></label><label class="field">Measured in<select id="pu"><option value="ft">feet</option><option value="m">metres</option><option value="yd">yards</option></select></label></div>
+  <table><tbody id="plotOut"></tbody></table>
+</section>
+<section class="card">
+  <h2>Gold value</h2>
+  <div class="row"><label class="field">Weight<input id="gw" inputmode="decimal" value="1"></label><label class="field">Unit<select id="gu"><option value="pavan">Pavan (8 g)</option><option value="g">Gram</option><option value="tola">Tola</option><option value="ozt">Troy ounce</option></select></label>
+  <label class="field">Karat<select id="gk"><option>24</option><option selected>22</option><option>21</option><option>18</option></select></label><label class="field">24K price per gram (your currency)<input id="gp" inputmode="decimal" placeholder="today's rate"></label></div>
+  <p class="big small" id="goldOut"></p>
+  <p class="note">Enter today's rate from your jeweller. Making charges and VAT are extra.</p>
+</section>
+<section class="card">
+  <h2>What size AC for a room?</h2>
+  <div class="row"><label class="field">Room length (m)<input id="al" inputmode="decimal" value="4"></label><label class="field">Width (m)<input id="aw" inputmode="decimal" value="5"></label><label class="field"><span><input id="ahot" type="checkbox" checked> Hot climate (Gulf summer, top floor or west-facing)</span></label></div>
+  <p class="big small" id="acOut"></p>
+  <p class="note">A rough guide. Big windows, many people or a kitchen need more.</p>
+</section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/unit-converter">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="units.js"></script><script src="app.js"></script>

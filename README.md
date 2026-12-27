@@ -15,6 +15,8 @@ A fast, offline unit converter with the everyday units, plus the land and gold u
 | Speed | m/s, km/h, mph, knot |
 | Data | bit, byte, KB/MB/GB/TB (1000) and KiB/MiB/GiB (1024) |
 | Time, energy | seconds to years; J, kJ, cal, kcal, Wh, kWh, BTU |
+| Pressure | Pa, kPa, bar, psi (tyres), atm, mmHg |
+| Power & AC | W, kW, hp, BTU/h, **AC ton** (ton of refrigeration) |
 | Temperature | °C, °F, K |
 | Fuel economy | km/L, L/100 km, US mpg, UK mpg |
 
@@ -23,7 +25,12 @@ All factors use exact definitions (for example 1 inch = 2.54 cm, 1 cent = 1/100 
 ## Features
 
 - Big result plus a table of the value in every unit of the category
-- Remembers your favourite units per category; swap button
+- Type it in plain words: `5 cent to sqft`, `22 pavan in g`, `32 psi to bar`, `98.6 F to C`
+- Remembers your favourite units per category; swap button; recent conversions; choose how many digits
+- Copy the result or a link that opens the same conversion
+- Plot area from length × width in square feet, m², cents, grounds and acres, plus the perimeter
+- Gold value from weight, karat and today's 24K rate (you type the rate, nothing is fetched)
+- Rough AC size for a room, with a hot-climate setting
 - Tests check exact definitions and that every pair converts back to the start value
 
 ## Run locally
